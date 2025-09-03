@@ -1,0 +1,10 @@
+# Build artifacts
+httpserver
+*.o
+src/*.o
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*~
